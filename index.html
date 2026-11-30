@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MKPatch — 免 Root 的 Xposed 框架</title>
+  <meta name="description" content="MKPatch 是基于 NPatch / Vector 的免 Root Xposed 框架，支持 Android 9–17、libxposed API 102，内置在线模块仓库。">
+  <meta property="og:title" content="MKPatch — 免 Root 的 Xposed 框架">
+  <meta property="og:description" content="把 Xposed 加载器与 Vector 核心直接补进目标 APK，无需 Root。">
+  <meta property="og:image" content="assets/home.webp">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top">
+      <img src="assets/icon.webp" alt="" width="34" height="34">
+      <span>MKPatch</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#features">功能</a>
+      <a href="#screens">截图</a>
+      <a href="#install">安装</a>
+      <a href="#credits">致谢</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="pill" href="https://t.me/mkpatch" target="_blank" rel="noreferrer">Telegram</a>
+      <a class="pill ghost" href="https://github.com/KissMeml/MKPatch" target="_blank" rel="noreferrer">GitHub</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="badge">libxposed API 102 · Android 9–17</span>
+        <h1>免 Root 的<br><em>Xposed 框架</em></h1>
+        <p class="lead">
+          MKPatch 把 Xposed 加载器和 Vector 核心直接补进目标 APK。
+          本地模式由管理器动态加载模块与作用域，集成模式可完全独立运行。
+        </p>
+        <div class="cta">
+          <a class="button primary" href="https://t.me/mkpatch" target="_blank" rel="noreferrer">
+            在 Telegram 获取安装包
+          </a>
+          <a class="button ghost" href="https://github.com/KissMeml/MKPatch" target="_blank" rel="noreferrer">
+            查看源码
+          </a>
+        </div>
+        <dl class="stats">
+          <div><dt>102</dt><dd>libxposed API</dd></div>
+          <div><dt>9–17</dt><dd>Android 版本</dd></div>
+          <div><dt>2</dt><dd>修补模式</dd></div>
+        </dl>
+      </div>
+      <div class="hero-shot">
+        <div class="phone">
+          <img src="assets/home.webp" alt="MKPatch 主界面" loading="eager">
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="section-head">
+        <span class="eyebrow">为什么用 MKPatch</span>
+        <h2>为免 Root 环境设计</h2>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <span class="tag blue">两种模式</span>
+          <h3>本地 / 集成，自行选择</h3>
+          <p>本地模式由管理器动态加载模块，改模块不用重补；集成模式把模块直接嵌进 APK，适合没有管理器的设备。</p>
+        </article>
+        <article class="card">
+          <span class="tag yellow">模块仓库</span>
+          <h3>在线仓库，一键安装</h3>
+          <p>内置模块仓库，支持搜索、详情、版本选择与下载安装，也可以换成你自己的仓库地址。</p>
+        </article>
+        <article class="card">
+          <span class="tag blue">MiuiX</span>
+          <h3>蓝白主题，默认克制</h3>
+          <p>原生 MiuiX 配色，白底与浅灰卡片，只用蓝色强调；Monet 动态取色作为可选项保留。</p>
+        </article>
+        <article class="card">
+          <span class="tag yellow">API 102</span>
+          <h3>跟随 libxposed 标准</h3>
+          <p>适配 libxposed API 101 / 102，支持运行目标查询、热重载回调等新接口。</p>
+        </article>
+        <article class="card">
+          <span class="tag blue">兼容性</span>
+          <h3>Android 9 到 17</h3>
+          <p>覆盖 API 28–37，arm64-v8a 与 x86_64，支持多用户与分应用作用域。</p>
+        </article>
+        <article class="card">
+          <span class="tag yellow">签名</span>
+          <h3>内置三套签名可选</h3>
+          <p>MKPatch、NPatch、FPA 三套内置签名，默认使用 MKPatch 自有密钥，也可以导入自己的 BKS。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="screens" class="section">
+      <div class="section-head">
+        <span class="eyebrow">界面</span>
+        <h2>干净、直接、不抢戏</h2>
+      </div>
+      <div class="shots">
+        <figure class="shot"><img src="assets/repo.webp" alt="模块仓库" loading="lazy"><figcaption>模块仓库</figcaption></figure>
+        <figure class="shot"><img src="assets/detail.webp" alt="模块详情" loading="lazy"><figcaption>模块详情与下载</figcaption></figure>
+        <figure class="shot"><img src="assets/settings.webp" alt="外观设置" loading="lazy"><figcaption>外观与主题</figcaption></figure>
+        <figure class="shot"><img src="assets/about.webp" alt="关于与致谢" loading="lazy"><figcaption>关于与致谢</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="install" class="section">
+      <div class="section-head">
+        <span class="eyebrow">开始使用</span>
+        <h2>三步完成修补</h2>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="step-index">1</span>
+          <div><h3>安装管理器</h3><p>从 Telegram 频道获取最新 MKPatch 管理器 APK，并授予存储与应用列表权限。</p></div>
+        </li>
+        <li>
+          <span class="step-index">2</span>
+          <div><h3>选择目标应用</h3><p>在首页选择要修补的应用，按需选择本地或集成模式，以及签名密钥。</p></div>
+        </li>
+        <li>
+          <span class="step-index">3</span>
+          <div><h3>修补并安装</h3><p>等待修补完成，卸载原应用后安装新包；本地模式可直接在管理器里管理模块。</p></div>
+        </li>
+      </ol>
+      <p class="note">升级或切换签名后，修补包通常需要先卸载再安装，请提前备份数据。</p>
+    </section>
+
+    <section id="credits" class="section">
+      <div class="section-head">
+        <span class="eyebrow">特别鸣谢</span>
+        <h2>站在这些项目肩上</h2>
+      </div>
+      <ul class="credits">
+        <li><a href="https://github.com/7723mod/NPatch" target="_blank" rel="noreferrer">NPatch</a><span>本项目所基于的原版免 Root Xposed 框架，感谢 Nk-Be 与贡献者。</span></li>
+        <li><a href="https://github.com/Nk-Be/Vector" target="_blank" rel="noreferrer">Vector</a><span>核心运行时与注入框架。</span></li>
+        <li><a href="https://github.com/LSPosed/LSPatch" target="_blank" rel="noreferrer">LSPatch</a><span>免 Root 修补方案的先行者。</span></li>
+        <li><a href="https://github.com/LSPosed/LSPosed" target="_blank" rel="noreferrer">LSPosed</a><span>现代 Xposed 生态与底层注入技术。</span></li>
+        <li><a href="https://github.com/rovo89/XposedBridge" target="_blank" rel="noreferrer">rovo89</a><span>Xposed 框架创始人。</span></li>
+        <li><a href="https://github.com/libxposed/api" target="_blank" rel="noreferrer">libxposed</a><span>Xposed API 标准化。</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="brand">
+        <img src="assets/icon.webp" alt="" width="30" height="30">
+        <span>MKPatch</span>
+      </div>
+      <p>仅供学习、研究与合法的应用兼容性工作使用。请遵守当地法律、应用条款与原开发者权益。</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://t.me/mkpatch" target="_blank" rel="noreferrer">Telegram</a>
+      <a href="https://github.com/KissMeml/MKPatch" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="https://github.com/KissMeml/MKPatch/blob/dev/LICENSE" target="_blank" rel="noreferrer">GPL-3.0</a>
+    </div>
+  </footer>
+</body>
+</html>
