@@ -1,6 +1,8 @@
 {
   "versionName": "1.1.0",
-  "versionCode": 873,
+  "versionCode": 875,
   "url": "https://github.com/KissMeml/MKPatch-site/releases/latest",
-  "notes": "\u4fee\u590d\u4fee\u8865\u540e\u542f\u52a8\u95ea\u9000\uff1aloader/metaloader \u7c7b\u540d\u9694\u79bb\u3001\u4fee\u8865\u524d\u51b2\u7a81\u9884\u68c0\u3001CI \u547d\u540d\u7a7a\u95f4\u9632\u62a4\u3002"
+  "apkUrl": "https://github.com/KissMeml/MKPatch-site/releases/latest/download/MKPatch-latest.apk",
+  "sha256": "03f363e7bcf797d33caf555d3166a8040a2ac20dd83b5ec59dfc49693c64fd75",
+  "notes": "\u8bbe\u7f6e\u5185\u68c0\u67e5\u66f4\u65b0\u540e\u53ef\u76f4\u63a5\u4e0b\u8f7d\u3001\u6821\u9a8c\u5e76\u5b89\u88c5\u3002"
 }
