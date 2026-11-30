@@ -1,6 +1,6 @@
 {
   "versionName": "1.1.0",
-  "versionCode": 869,
+  "versionCode": 873,
   "url": "https://github.com/KissMeml/MKPatch-site/releases/latest",
-  "notes": "\u5728\u7ebf\u6a21\u5757\u4ed3\u5e93\u3001MiuiX \u84dd\u767d\u4e3b\u9898\u3001\u89e6\u611f\u53cd\u9988\u3001\u539f\u7248\u56fe\u6807\u3002"
+  "notes": "\u4fee\u590d\u4fee\u8865\u540e\u542f\u52a8\u95ea\u9000\uff1aloader/metaloader \u7c7b\u540d\u9694\u79bb\u3001\u4fee\u8865\u524d\u51b2\u7a81\u9884\u68c0\u3001CI \u547d\u540d\u7a7a\u95f4\u9632\u62a4\u3002"
 }
