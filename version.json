@@ -1,8 +1,8 @@
 {
-  "versionName": "1.2.8",
-  "versionCode": 10208,
+  "versionName": "1.2.9",
+  "versionCode": 10209,
   "url": "https://github.com/KissMeml/MKPatch-site/releases/latest",
-  "apkUrl": "https://github.com/KissMeml/MKPatch-site/releases/download/v1.2.8/MKPatch-v1.2.8-10208-release.apk",
-  "sha256": "2202a3b204f6c9c23a0dd66c6be0eb392184fd442529881ef2b7a6589004f658",
-  "notes": "1.2.8 更新内容：\n• 开屏背景改为白色，不再闪黑\n• 新增 KernelSU 同款启动动画：品牌 X 逐笔绘制\n• 启动画面等待首帧渲染完成后再淡出，避免白屏闪烁\n• 启动主题兼容 Android 11 及以上"
+  "apkUrl": "https://github.com/KissMeml/MKPatch-site/releases/download/v1.2.9/MKPatch-v1.2.9-10209-release.apk",
+  "sha256": "b06948c5df1dbe2ef321cbb0123c89e01af719fb8fc28c13ee6dbcfeadbf0c11",
+  "notes": "1.2.9 \u66f4\u65b0\u5185\u5bb9\uff1a\n\u2022 \u542f\u52a8\u52a8\u753b\u6539\u4e3a\u5e94\u7528\u5185\u7ed8\u5236\uff0cColorOS / MIUI \u7b49\u9690\u85cf\u7cfb\u7edf\u542f\u52a8\u56fe\u6807\u7684\u8bbe\u5907\u4e5f\u80fd\u770b\u5230\n\u2022 \u767d\u8272\u542f\u52a8\u80cc\u666f\uff0c\u54c1\u724c\u5706\u76d8\u6de1\u5165 + \u767d\u8272 X \u9010\u7b14\u7ed8\u5236\n\u2022 \u52a8\u753b\u7ed3\u675f\u540e\u81ea\u52a8\u6de1\u51fa\uff0c\u4e0d\u963b\u585e\u8fdb\u5165\u4e3b\u754c\u9762"
 }
