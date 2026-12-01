@@ -1,8 +1,8 @@
 {
   "versionName": "1.1.0",
-  "versionCode": 881,
+  "versionCode": 882,
   "url": "https://github.com/KissMeml/MKPatch-site/releases/latest",
   "apkUrl": "https://github.com/KissMeml/MKPatch-site/releases/latest/download/MKPatch-latest.apk",
-  "sha256": "1d57a36fd2d10894b214a1e69449a0080c75a5a1cf22ae860d318d4c36895a4c",
-  "notes": "\u4fee\u590d\u68c0\u67e5\u66f4\u65b0\uff1b\u5e94\u7528\u5185\u4e0b\u8f7d\u3001\u6821\u9a8c\u5e76\u5b89\u88c5\u3002"
+  "sha256": "b49243012200e9a67418b39949c3b3642992f79647b006d97e169f6c82220fea",
+  "notes": "XPatch \u517c\u5bb9\u5907\u4efd\u4e0e\u6062\u590d\uff1b\u4fee\u590d\u68c0\u67e5\u66f4\u65b0\u3002"
 }
