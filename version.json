@@ -1,8 +1,8 @@
 {
-  "versionName": "1.2.6",
-  "versionCode": 10206,
+  "versionName": "1.2.7",
+  "versionCode": 10207,
   "url": "https://github.com/KissMeml/MKPatch-site/releases/latest",
-  "apkUrl": "https://github.com/KissMeml/MKPatch-site/releases/download/v1.2.6/MKPatch-v1.2.6-10206-release.apk",
-  "sha256": "8270db391abb76d35fc316557f25a5af6fd9e36d4e60b9d2da7668078f8f474f",
-  "notes": "1.2.6 \u66f4\u65b0\u5185\u5bb9\uff1a\n\u2022 \u66f4\u65b0\u6539\u4e3a\u4ea4\u7ed9\u7cfb\u7edf\u5b89\u88c5\u5668\uff0c\u4e0d\u518d\u8bef\u62a5\u5931\u8d25\n\u2022 \u672a\u5141\u8bb8\u672a\u77e5\u6765\u6e90\u65f6\u5f15\u5bfc\u6388\u6743\uff0c\u8fd4\u56de\u540e\u91cd\u8bd5\n\u2022 \u66f4\u65b0\u5f39\u7a97\u652f\u6301\u957f\u65e5\u5fd7\u6eda\u52a8\n\u2022 \u81ea\u52a8\u68c0\u67e5\u5230\u65b0\u7248\u672c\u540e\u76f4\u63a5\u5f39\u7a97\n\u2022 \u5907\u4efd\u4e0e\u6062\u590d\u3001XPatch \u7b7e\u540d\u3001\u968f\u673a\u6ce8\u5165\u6761\u76ee"
+  "apkUrl": "https://github.com/KissMeml/MKPatch-site/releases/download/v1.2.7/MKPatch-v1.2.7-10207-release.apk",
+  "sha256": "0c68ea752bae1f9ff7b4308e04ae54c56d766e6807de637ba9d669eb5e1066dc",
+  "notes": "1.2.7 \u66f4\u65b0\u5185\u5bb9\uff1a\n\u2022 \u66f4\u65b0\u65f6\u8c03\u7528\u8bbe\u7f6e\u91cc\u9009\u62e9\u7684\u7b2c\u4e09\u65b9\u5b89\u88c5\u5668\n\u2022 \u672a\u9009\u62e9\u65f6\u624d\u56de\u843d\u5230\u7cfb\u7edf\u5b89\u88c5\u5668\n\u2022 \u7248\u672c\u5316 APK \u76f4\u94fe\uff0c\u907f\u514d SHA-256 \u6821\u9a8c\u5931\u8d25\n\u2022 \u81ea\u52a8\u5f39\u7a97\u4e0e\u957f\u65e5\u5fd7\u6eda\u52a8"
 }
