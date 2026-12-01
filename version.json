@@ -1,8 +1,8 @@
 {
-  "versionName": "1.2.7",
-  "versionCode": 10207,
+  "versionName": "1.2.8",
+  "versionCode": 10208,
   "url": "https://github.com/KissMeml/MKPatch-site/releases/latest",
-  "apkUrl": "https://github.com/KissMeml/MKPatch-site/releases/download/v1.2.7/MKPatch-v1.2.7-10207-release.apk",
-  "sha256": "0c68ea752bae1f9ff7b4308e04ae54c56d766e6807de637ba9d669eb5e1066dc",
-  "notes": "1.2.7 \u66f4\u65b0\u5185\u5bb9\uff1a\n\u2022 \u66f4\u65b0\u65f6\u8c03\u7528\u8bbe\u7f6e\u91cc\u9009\u62e9\u7684\u7b2c\u4e09\u65b9\u5b89\u88c5\u5668\n\u2022 \u672a\u9009\u62e9\u65f6\u624d\u56de\u843d\u5230\u7cfb\u7edf\u5b89\u88c5\u5668\n\u2022 \u7248\u672c\u5316 APK \u76f4\u94fe\uff0c\u907f\u514d SHA-256 \u6821\u9a8c\u5931\u8d25\n\u2022 \u81ea\u52a8\u5f39\u7a97\u4e0e\u957f\u65e5\u5fd7\u6eda\u52a8"
+  "apkUrl": "https://github.com/KissMeml/MKPatch-site/releases/download/v1.2.8/MKPatch-v1.2.8-10208-release.apk",
+  "sha256": "2202a3b204f6c9c23a0dd66c6be0eb392184fd442529881ef2b7a6589004f658",
+  "notes": "1.2.8 更新内容：\n• 开屏背景改为白色，不再闪黑\n• 新增 KernelSU 同款启动动画：品牌 X 逐笔绘制\n• 启动画面等待首帧渲染完成后再淡出，避免白屏闪烁\n• 启动主题兼容 Android 11 及以上"
 }
