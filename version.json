@@ -1,8 +1,8 @@
 {
-  "versionName": "1.2.10",
-  "versionCode": 10210,
+  "versionName": "1.2.11",
+  "versionCode": 10211,
   "url": "https://github.com/KissMeml/MKPatch-site/releases/latest",
-  "apkUrl": "https://github.com/KissMeml/MKPatch-site/releases/download/v1.2.10/MKPatch-v1.2.10-10210-release.apk",
-  "sha256": "8c9607f97cd8fb5d6d977cf6938af7ca2b514e63c5e2e1809afa2c5d41751469",
-  "notes": "1.2.10 \u66f4\u65b0\u5185\u5bb9\uff1a\n\u2022 \u542f\u52a8\u52a8\u753b\u6539\u7528\u5f53\u524d\u5e94\u7528\u56fe\u6807\uff08\u9542\u7a7a X + \u5e95\u90e8 MKPatch \u5b57\u6837\uff09\n\u2022 \u56fe\u6807\u62c6\u6210\u56db\u5757\uff0c\u4ece\u56db\u89d2\u6ed1\u5165\u62fc\u5408\u540e\u6de1\u51fa\n\u2022 \u7eaf\u767d\u542f\u52a8\u80cc\u666f\uff0c\u517c\u5bb9\u9690\u85cf\u7cfb\u7edf\u542f\u52a8\u56fe\u6807\u7684 OEM"
+  "apkUrl": "https://github.com/KissMeml/MKPatch-site/releases/download/v1.2.11/MKPatch-v1.2.11-10211-release.apk",
+  "sha256": "cc9245a2f63b83758f9a5ac9c5b894048018c63b1a7db4582baa3a9b32e85665",
+  "notes": "1.2.11 \u66f4\u65b0\u5185\u5bb9\uff1a\n\u2022 \u542f\u52a8\u62fc\u5408\u52a8\u753b\u653e\u6162\uff1a\u56db\u5757\u6ed1\u5165 800ms\n\u2022 \u62fc\u5408\u5b8c\u6210\u540e\u505c\u7559 700ms\uff0c\u518d\u6de1\u51fa\n\u2022 \u52a8\u753b\u7ec6\u8282\u66f4\u6e05\u695a"
 }
