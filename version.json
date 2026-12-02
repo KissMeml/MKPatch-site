@@ -1,8 +1,8 @@
 {
-  "versionName": "1.2.12",
-  "versionCode": 10212,
+  "versionName": "1.3.0",
+  "versionCode": 10300,
   "url": "https://github.com/KissMeml/MKPatch-site/releases/latest",
-  "apkUrl": "https://github.com/KissMeml/MKPatch-site/releases/download/v1.2.12/MKPatch-v1.2.12-10212-release.apk",
-  "sha256": "9d35b63a34f2fd8ba159444aebbca719dfb1b3f8d35c2947a74980b49626f02e",
-  "notes": "1.2.12 \u66f4\u65b0\u5185\u5bb9\uff1a\n\u2022 \u8bbe\u7f6e\u4e2d\u7684\u5907\u4efd\u3001\u6062\u590d\u3001\u68c0\u67e5\u66f4\u65b0\u6309\u987a\u5e8f\u6392\u5217\n\u2022 \u4e09\u9879\u90fd\u8865\u4e0a\u4e86\u5bf9\u5e94\u56fe\u6807"
+  "apkUrl": "https://github.com/KissMeml/MKPatch-site/releases/download/v1.3.0/MKPatch-v1.3.0-10300-release.apk",
+  "sha256": "0f5780e5d02966c5bb42ed853e66307f27bf4314bd08e23dd4e43e0b11e21e79",
+  "notes": "1.3.0 \u66f4\u65b0\u5185\u5bb9\uff1a\n\u2022 HiddenApiBypass \u5347\u7ea7\u5230 6.2\uff0c\u6539\u5584 Android 16/17 \u7684\u9690\u85cf API \u53cd\u5c04\u517c\u5bb9\u6027\n\u2022 \u5907\u4efd\u53ef\u6309\u8303\u56f4\u9009\u62e9\uff1a\u8bbe\u7f6e / \u6a21\u5757\u4f5c\u7528\u57df / \u7b7e\u540d\n\u2022 \u65b0\u589e\u5d29\u6e83\u65e5\u5fd7\u6355\u83b7\uff0c\u53ef\u5728\u8bbe\u7f6e\u4e2d\u67e5\u770b\u3001\u5206\u4eab\u6216\u6e05\u9664\n\u2022 \u5b89\u88c5\u8865\u4e01\u65f6\u53ef\u9009\u5f53\u524d\u7528\u6237\u6216\u6240\u6709\u7528\u6237/\u5206\u8eab"
 }
