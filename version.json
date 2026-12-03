@@ -1,8 +1,8 @@
 {
-  "versionName": "1.3.0",
-  "versionCode": 10300,
+  "versionName": "1.3.1",
+  "versionCode": 10301,
   "url": "https://github.com/KissMeml/MKPatch-site/releases/latest",
-  "apkUrl": "https://github.com/KissMeml/MKPatch-site/releases/download/v1.3.0/MKPatch-v1.3.0-10300-release.apk",
-  "sha256": "0f5780e5d02966c5bb42ed853e66307f27bf4314bd08e23dd4e43e0b11e21e79",
-  "notes": "1.3.0 \u66f4\u65b0\u5185\u5bb9\uff1a\n\u2022 HiddenApiBypass \u5347\u7ea7\u5230 6.2\uff0c\u6539\u5584 Android 16/17 \u7684\u9690\u85cf API \u53cd\u5c04\u517c\u5bb9\u6027\n\u2022 \u5907\u4efd\u53ef\u6309\u8303\u56f4\u9009\u62e9\uff1a\u8bbe\u7f6e / \u6a21\u5757\u4f5c\u7528\u57df / \u7b7e\u540d\n\u2022 \u65b0\u589e\u5d29\u6e83\u65e5\u5fd7\u6355\u83b7\uff0c\u53ef\u5728\u8bbe\u7f6e\u4e2d\u67e5\u770b\u3001\u5206\u4eab\u6216\u6e05\u9664\n\u2022 \u5b89\u88c5\u8865\u4e01\u65f6\u53ef\u9009\u5f53\u524d\u7528\u6237\u6216\u6240\u6709\u7528\u6237/\u5206\u8eab"
+  "apkUrl": "https://github.com/KissMeml/MKPatch-site/releases/download/v1.3.1/MKPatch-v1.3.1-10301-release.apk",
+  "sha256": "e3367f2820b31dbd66b6724dc5184d02d40e06507feb5f6e9c46bcce1871e14b",
+  "notes": "1.3.1 \u66f4\u65b0\u5185\u5bb9\uff1a\n\u2022 \u6a21\u5757\u8fde\u7eed 3 \u6b21\u542f\u52a8\u5d29\u6e83\u4f1a\u81ea\u52a8\u7981\u7528\uff0c\u66f4\u65b0\u6a21\u5757\u6216 24 \u5c0f\u65f6\u540e\u81ea\u52a8\u6062\u590d\n\u2022 \u6a21\u5757 native \u5e93\u4f18\u5148\u4f7f\u7528\u5df2\u5b89\u88c5\u5e94\u7528\u7684 lib \u76ee\u5f55\uff0c\u51cf\u5c11 .so \u52a0\u8f7d\u5931\u8d25\n\u2022 \u6838\u5fc3\u5207\u6362\u5230 MKPatch \u7684 Vector fork\uff08\u5305\u542b\u4ee5\u4e0a\u4fee\u590d\uff09"
 }
