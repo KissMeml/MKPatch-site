@@ -1,8 +1,8 @@
 {
-  "versionName": "1.5.0",
-  "versionCode": 10500,
+  "versionName": "1.5.1",
+  "versionCode": 10501,
   "url": "https://github.com/KissMeml/MKPatch-site/releases/latest",
-  "apkUrl": "https://github.com/KissMeml/MKPatch-site/releases/download/v1.5.0/MKPatch-v1.5.0-10500-release.apk",
-  "sha256": "7528e63d97324b593c8970211d35e7ed2b574f586487b5a45208d41360fefb9b",
-  "notes": "1.5.0 \u66f4\u65b0\u5185\u5bb9\uff1a\n\u2022 \u591a\u7528\u6237/\u5206\u8eab\u4f5c\u7528\u57df\uff1a\u5728\u5e94\u7528\u8be6\u60c5\u7684\u6a21\u5757\u4f5c\u7528\u57df\u5361\u7247\u91cc\u5207\u6362 Android \u7528\u6237\uff08\u5de5\u4f5c\u8d44\u6599/\u5206\u8eab\uff09\uff0c\u6309\u7528\u6237\u67e5\u770b\u548c\u7f16\u8f91\u4f5c\u7528\u57df\n\u2022 \u4f5c\u7528\u57df\u6570\u636e\u5e93\u6539\u4e3a per-user \u5b58\u50a8\uff0c\u65e7\u6570\u636e\u81ea\u52a8\u8fc1\u79fb\u5230\u4e3b\u7528\u6237\n\u2022 \u6a21\u5757\u670d\u52a1\u548c Binder \u6309\u8c03\u7528\u7528\u6237\u8fd4\u56de\u4f5c\u7528\u57df\n\u2022 \u8de8\u7528\u6237\u5207\u6362/\u63a8\u9001\u9700\u8981 Shizuku\uff1b\u6ca1\u6709 Shizuku \u65f6\u53ea\u663e\u793a\u5f53\u524d\u7528\u6237"
+  "apkUrl": "https://github.com/KissMeml/MKPatch-site/releases/download/v1.5.1/MKPatch-v1.5.1-10501-release.apk",
+  "sha256": "c0b1f7c91cca05fe6d2407839054c96414a26daebb48c41c6128e48dec4e0ef4",
+  "notes": "1.5.1 \u66f4\u65b0\u5185\u5bb9\uff1a\n\u2022 \u5185\u7f6e FPA \u7b7e\u540d\u5bc6\u94a5\u66f4\u65b0\u4e3a\u5f53\u524d FPA \u7684 builtin_signature \u5bc6\u94a5\uff08SHA-256 95A86065\u2026FDFE\uff09\n\u2022 \u4e4b\u524d\u7528\u65e7 FPA \u5bc6\u94a5\u7b7e\u8fc7\u7684\u8865\u4e01\u5305\u9700\u8981\u91cd\u65b0\u4fee\u8865\u624d\u4f1a\u6362\u6210\u65b0\u7b7e\u540d\n\u2022 \u5176\u4ed6\u529f\u80fd\u4e0d\u53d8"
 }
