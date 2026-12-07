@@ -1,8 +1,8 @@
 {
-  "versionName": "1.5.2",
-  "versionCode": 10502,
+  "versionName": "1.5.3",
+  "versionCode": 10503,
   "url": "https://github.com/KissMeml/MKPatch-site/releases/latest",
-  "apkUrl": "https://github.com/KissMeml/MKPatch-site/releases/download/v1.5.2/MKPatch-v1.5.2-10502-release.apk",
-  "sha256": "b5ac00023d55b4c6f66f94a85f208aa11ab4d69a1864bc9e49a626f31870908c",
-  "notes": "1.5.2 \u66f4\u65b0\u5185\u5bb9\uff1a\n\u2022 FPA \u9884\u8bbe\u6062\u590d\u4e3a FPA 3.7 \u7684\u5185\u7f6e\u7b7e\u540d key\uff08CBB0937E\u20265EBD\uff09\n\u2022 1.5.1 \u7684 95A8 key \u4f5c\u5e9f\uff0c1.5.2 \u4e0e 1.5.0 \u7684 FPA \u7b7e\u540d\u4e00\u81f4\n\u2022 \u4e4b\u524d\u7528 3.7 key \u7b7e\u8fc7\u7684\u8865\u4e01\u5305\u53ef\u4ee5\u7ee7\u7eed\u8986\u76d6\u5b89\u88c5\n\u2022 \u5176\u4ed6\u529f\u80fd\u4e0d\u53d8"
+  "apkUrl": "https://github.com/KissMeml/MKPatch-site/releases/download/v1.5.3/MKPatch-v1.5.3-10503-release.apk",
+  "sha256": "7c5cafa1044fce1e200fe53397608ca49eee6d3036206f310969a10038f028b8",
+  "notes": "1.5.3 \u66f4\u65b0\u5185\u5bb9\uff1a\n\u2022 \u4fee\u8865\u9875\u9762\u65b0\u589e\u201c\u7b7e\u540d\u201d\u9009\u62e9\uff1aMKPatch / NPatch / FPA / XPatch / \u81ea\u5b9a\u4e49\n\u2022 \u4fee\u590d\u5207\u6362\u7b7e\u540d\u540e\u5b9e\u9645\u4ecd\u7528\u65e7 key \u7684\u95ee\u9898\uff0c\u9009\u4e2d\u5373\u65f6\u751f\u6548\n\u2022 FPA \u4fdd\u6301 FPA 3.7 \u7684 CBB0937E\u20265EBD\n\u2022 \u81ea\u5b9a\u4e49\u7b7e\u540d\u9700\u5148\u5728\u8bbe\u7f6e\u4e2d\u5bfc\u5165"
 }
